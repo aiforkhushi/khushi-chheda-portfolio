@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khushi Chheda — Art Director | Selected Work</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0D0E10; --surface: #15161A; --line: rgba(242,239,233,0.10);
+    --line-strong: rgba(242,239,233,0.24); --ink: #F2EFE9; --soft: #A9A39B; --muted: #706B64;
+  }
+  body {
+    font-family: 'DM Sans', 'Segoe UI', sans-serif; color: var(--ink);
+    background:
+      radial-gradient(ellipse 80% 45% at 78% -10%, rgba(199,74,47,0.18), transparent 62%),
+      radial-gradient(ellipse 65% 38% at 12% 105%, rgba(48,118,188,0.14), transparent 65%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 28px 64px; }
+  header.top {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-bottom: 16px; border-bottom: 1px solid var(--line);
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted);
+  }
+  .cv-btn {
+    color: var(--ink); border: 1px solid var(--line-strong); border-radius: 99px;
+    padding: 7px 16px; letter-spacing: 0.08em; transition: background 0.2s, color 0.2s;
+  }
+  .cv-btn:hover { background: var(--ink); color: var(--bg); }
+  .hero { padding: 54px 0 42px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #E2A391; margin-bottom: 14px; }
+  .hero h1 {
+    font-family: 'Fraunces', Georgia, serif; font-size: clamp(42px, 6vw, 68px);
+    font-weight: 500; line-height: 0.96; letter-spacing: -0.03em; max-width: 780px;
+  }
+  .hero h1 em { font-style: italic; font-weight: 400; color: #D7B479; }
+  .hero p { font-size: 16px; color: var(--soft); line-height: 1.62; max-width: 580px; margin-top: 18px; }
+  .grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 38px;
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+    overflow: hidden; display: flex; flex-direction: column;
+    transition: border-color 0.25s, transform 0.25s;
+  }
+  .card:hover { border-color: var(--line-strong); transform: translateY(-4px); }
+  .thumb { aspect-ratio: 16 / 10; overflow: hidden; background: #1B1D22; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+  .card:hover .thumb img { transform: scale(1.03); }
+  .body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .idx { font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; }
+  .c1 .idx { color: #7FB8EC; }
+  .c2 .idx { color: #ECC15C; }
+  .c3 .idx { color: #D7B479; }
+  .c4 .idx { color: #E2A391; }
+  .card h2 { font-family: 'Fraunces', Georgia, serif; font-size: 26px; font-weight: 500; line-height: 1.1; }
+  .card p { font-size: 13.5px; color: var(--soft); line-height: 1.5; margin-top: 4px; }
+  .go { margin-top: auto; padding-top: 14px; font-size: 12.5px; font-weight: 600; color: var(--ink); }
+  footer {
+    margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;
+    font-size: 13px; color: var(--muted);
+  }
+  footer a { color: var(--ink); border-bottom: 1px solid var(--line-strong); }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <span>Khushi Chheda &nbsp;&middot;&nbsp; Selected Work</span>
+      <a class="cv-btn" href="Khushi-Chheda-CV.pdf" target="_blank">Download CV &nearr;</a>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">Art Director &amp; Brand Designer &nbsp;&middot;&nbsp; Mumbai</div>
+      <h1>Work that went to print, stage &amp; <em>real feeds.</em></h1>
+      <p>Four curated case studies — event identities, 169 published book pages, and social content systems. Tap any project to inspect it up close.</p>
+    </section>
+
+    <main class="grid">
+      <a class="card c1" href="investocraft/">
+        <div class="thumb"><img src="assets/ic-new/ic-lanyard-hero.jpg" alt="Investocraft 20-20" style="object-position: center 45%;"></div>
+        <div class="body">
+          <div class="idx">01 &middot; Event Identity &amp; Print</div>
+          <h2>Investocraft 20-20</h2>
+          <p>CVOCA &times; JM Financial at Hotel Sahara Star — badges, passes, backdrop &amp; main-stage LEDs.</p>
+          <div class="go">View case study &rarr;</div>
+        </div>
+      </a>
+      <a class="card c2" href="urban-vision/">
+        <div class="thumb"><img src="mockups/urban-vision-stage.jpg" alt="Urban Vision Debate 2026"></div>
+        <div class="body">
+          <div class="idx">02 &middot; Civic &amp; Live Event</div>
+          <h2>Urban Vision Debate 2026</h2>
+          <p>BMC, CIDCO, MMRDA &amp; HSNC — posters, QR standees, podium wraps &amp; auditorium screens.</p>
+          <div class="go">View case study &rarr;</div>
+        </div>
+      </a>
+      <a class="card c3" href="editorial-books/">
+        <div class="thumb"><img src="mockups/editorial-books-mockup.jpg" alt="Published Books"></div>
+        <div class="body">
+          <div class="idx">03 &middot; Editorial &amp; Print</div>
+          <h2>Published Books</h2>
+          <p>3 books, 169 offset-ready pages — Awards 2024, IPO Readiness Handbook &amp; Virasat.</p>
+          <div class="go">View case study &rarr;</div>
+        </div>
+      </a>
+      <a class="card c4" href="aidea-homes/">
+        <div class="thumb"><img src="assets/ig-clean/ah-grid.jpg" alt="Aidea Homes Instagram"></div>
+        <div class="body">
+          <div class="idx">04 &middot; Social Content System</div>
+          <h2>Aidea Homes</h2>
+          <p>Content calendar, AI reels, static posts &amp; editorial carousels from client-supplied shoots.</p>
+          <div class="go">View case study &rarr;</div>
+        </div>
+      </a>
+    </main>
+
+    <footer>
+      <div><a href="mailto:anmolaibykhushi@gmail.com">anmolaibykhushi@gmail.com</a> &nbsp;&middot;&nbsp; <a href="tel:+917045777588">+91 70457 77588</a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/khushichheda/" target="_blank">LinkedIn</a></div>
+      <div>Matunga East, Mumbai</div>
+    </footer>
+  </div>
+</body>
+</html>
